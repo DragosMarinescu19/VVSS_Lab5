@@ -1,0 +1,2 @@
+server,username,password,expectedError
+localhost,vvta21,parola_gresita,Unable to login
